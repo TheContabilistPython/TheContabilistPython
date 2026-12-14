@@ -10,7 +10,7 @@
   em português, inglês e espanhol
 </p>
 
-Olá, sou o Eduardo, contador e economista formado pela UFSC, de Florianópolis. O **Out of Your
+Olá, sou o Eduardo, economista formado pela UFSC, de Florianópolis. O **Out of Your
 League** é o meu projeto de dados de futebol. Ele cobre as Séries A e B de 2026 partida a partida,
 com um modelo que simula o resto da temporada e diz a chance de cada time ser campeão, se
 classificar ou cair.
